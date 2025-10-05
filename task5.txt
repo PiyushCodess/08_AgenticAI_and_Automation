@@ -1,0 +1,19 @@
+AutoGen (Microsoft): 
+A framework that facilitates conversations among multiple agents, allowing them to autonomously plan,
+execute code, and collaborate on tasks.
+ 
+CrewAI: 
+Designed for organizing agents into structured teams with roles, tasks,
+and communication protocols, promoting rapid development of agent-based applications. 
+
+LangGraph: 
+Builds upon LangChain by introducing a directed graph-based framework 
+for managing complex, multi-step workflows, providing transparent state management and debugging capabilities. 
+
+LlamaIndex:
+A data framework that acts as a "data middleware," connecting LLMs to your custom 
+data sources to ground their outputs, reduce hallucinations, and improve trust. 
+
+Semantic Kernel (Microsoft):
+A framework for combining LLMs with symbolic reasoning, function calling, and memory, 
+making it suitable for integration into enterprise applications. 
